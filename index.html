@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Renjith KP – Data Governance Portfolio</title>
+  </head>
+  <body>
+    <header class="site_header">
+      <div class="wrapper_inner">
+        <nav class="site_header_nav" aria-label="Primary">
+          <ul role="list" class="flex flex_center">
+            <li><a href="#hero">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#work">WORK</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section id="hero">
+        <div class="wrapper">
+          <div class="wrapper_inner">
+            <div class="text_center hero_content">
+              <h1 class="h2">Renjith K P</h1>
+              <p class="h5">Data Governance &amp; Information Architect</p>
+            </div>
+          </div>
+
+          <ul role="list" class="flex flex_between hero_social">
+            <li><address>Bengaluru, India</address></li>
+            <li>
+              <ul role="list" class="flex">
+                <li>Find me online</li>
+                <li>
+                  <a href="https://github.com/ranjorite" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <img src="assets/icon-github.svg" alt="GitHub" width="24" height="24" />
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.linkedin.com/in/renjith-k-p-pmp%C2%AE-caio%C2%AE-togaf%C2%AE-dcam%C2%AE-cdmc%C2%AE-lssbb%C2%AE-24a83850/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <!-- make sure this file exists as .svg (not .svg.png) -->
+                    <img src="assets/icon-linkedin.svg.png" alt="LinkedIn" width="24" height="24" />
+                  </a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <div class="wrapper">
+          <div class="text_center">
+            <h2>
+              I lead Enterprise Data Governance — Metadata &amp; Lineage, and Data Quality to drive compliant, trustworthy analytics.
+            </h2>
+          </div>
+          <div class="wrapper_inner">
+            <div class="about_content flex flex_around">
+              <figure class="about_figure text_center">
+                <img width="200" height="200" src="assets/user.png" alt="Renjith portrait" class="about_img" />
+                <figcaption class="about_caption">Renjith K P</figcaption>
+              </figure>
+              <p class="h5">
+                Data Governance &amp; Management Leader with 15+ years of experience driving enterprise-wide 
+                data strategies, ownership frameworks, and compliance initiatives across global financial institutions 
+                (BT, Morgan Stanley, HSBC, Standard Chartered).<br><br>
+                Proven expertise in managing Critical Data Elements (CDEs), metadata, lineage, and data quality 
+                to support advanced analytics, regulatory requirements, and business objectives.<br><br>
+                Skilled in leading cross-functional teams, delivering across multiple workstreams, and resolving 
+                data issues to reduce risk and enhance reporting accuracy.<br><br>
+                Certified in DCAM, CDMC, TOGAF, PMP, and CAIO, with deep knowledge of Agile delivery, 
+                cloud platforms, and data management frameworks.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WORK / LOGOS -->
+      <section id="work">
+        <div class="wrapper_inner">
+          <div class="text_center">
+            <h4 class="h5">
+              I’ve helped global organizations strengthen governance and improve data quality at scale.
+            </h4>
+            <ul role="list" class="work_logos flex flex_center">
+              <li><img src="assets/BT.png" alt="BT" /></li>
+              <li><img src="assets/morganstanley.png" alt="Morgan Stanley" /></li>
+              <li><img src="assets/standardchartered.png" alt="Standard Chartered" /></li>
+              <li><img src="assets/hsbc.png" alt="HSBC" /></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <div class="wrapper">
+          <div class="text_left">
+            <p>
+              Want to work together? <br />
+              I’d love to hear from you.
+            </p>
+          </div>
+
+          <div class="wrapper_inner">
+            <h5 class="h3">Contact Me</h5>
+
+            <form 
+              id="contactForm"
+              action="https://formspree.io/f/xzzvlpre"
+              method="POST"
+              class="contact_form"
+              novalidate
+            >
+              <div class="flex">
+                <div class="form_group">
+                  <label for="name">NAME</label>
+                  <input type="text" id="name" name="name" autocomplete="name" required />
+                </div>
+                <div class="form_group">
+                  <label for="email">EMAIL</label>
+                  <input type="email" id="email" name="email" autocomplete="email" required />
+                </div>
+              </div>
+
+              <div class="form_group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+              </div>
+
+              <!-- Optional helpers -->
+              <input type="hidden" name="_subject" value="New message from portfolio site" />
+              <input type="text" name="_gotcha" autocomplete="off" style="display:none" />
+
+              <button id="submitBtn" type="submit">SEND MESSAGE</button>
+            </form>
+
+            <p id="successMessage" style="display:none; color:#0a7b28; margin-top:10px; font-weight:600;">
+              ✅ Thank you! Your message has been sent.
+            </p>
+            <p id="errorMessage" style="display:none; color:#b00020; margin-top:10px; font-weight:600;">
+              ❌ Sorry, something went wrong. Please try again.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <section id="footer">
+        <div class="wrapper">
+          <div class="text_right">
+            <p>&copy; <span id="y"></span> Renjith K P</p>
+          </div>
+        </div>
+      </section>
+    </footer>
+
+    <script>
+      // Update year
+      document.getElementById('y').textContent = new Date().getFullYear();
+
+      // Handle form submit without redirect
+      const form = document.getElementById('contactForm');
+      const submitBtn = document.getElementById('submitBtn');
+      const successMessage = document.getElementById('successMessage');
+      const errorMessage = document.getElementById('errorMessage');
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault(); // prevent default redirect
+        successMessage.style.display = 'none';
+        errorMessage.style.display = 'none';
+
+        // basic client-side validation
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+
+        // disable button while sending
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+
+        try {
+          const data = new FormData(form);
+          const resp = await fetch(form.action, {
+            method: form.method,
+            body: data,
+            headers: { 'Accept': 'application/json' }
+          });
+
+          if (resp.ok) {
+            form.reset();
+            successMessage.style.display = 'block';
+          } else {
+            errorMessage.style.display = 'block';
+          }
+        } catch (err) {
+          errorMessage.style.display = 'block';
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'SEND MESSAGE';
+        }
+      });
+    </script>
+  </body>
+</html>
